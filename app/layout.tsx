@@ -4,14 +4,14 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { TemplateStoreProvider } from "@/providers/template-store-provider"
-import { Analytics } from "@vercel/analytics/react"
-import { SpeedInsights } from "@vercel/speed-insights/next"
 import { GeistMono } from "geist/font/mono"
 import { GeistSans } from "geist/font/sans"
 
 import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 import { Toaster } from "@/components/ui/sonner"
+import { Analytics } from "@/components/layout/analytics"
+import { Glitchtip } from "@/components/layout/glitchtip"
 import { ModeToggle } from "@/components/mode-toggle"
 import { MobileNav } from "@/components/nav/mobile-nav"
 import { ThemeProvider } from "@/components/theme-provider"
@@ -144,8 +144,8 @@ export default async function RootLayout({
 
         <Toaster />
 
-        <SpeedInsights />
         <Analytics />
+        <Glitchtip />
       </body>
     </html>
   )
